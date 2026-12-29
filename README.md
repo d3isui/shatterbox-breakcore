@@ -7,8 +7,8 @@ it generates stays editable.
 
 ![The Shatterbox desktop app with a song loaded](docs/screenshot.png)
 
-**Hear it:** demo MP3s are attached to the
-[latest release](https://github.com/d3isui/shatterbox-breakcore/releases/latest).
+**Demos and downloads:** see the
+[releases page](https://github.com/d3isui/shatterbox-breakcore/releases).
 
 - **Desktop app and command line**, sharing one engine.
 - **Onboard kit of 198 samples, all free to release music with**: 27 breaks,
