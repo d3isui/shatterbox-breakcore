@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Shatterbox
+GenericName=Breakcore Generator
+Comment=Generate breakcore loops and songs from onboard or your own samples
+Exec=shatterbox gui %f
+Icon=shatterbox
+Terminal=false
+Categories=AudioVideo;Audio;Music;Sequencer;
+Keywords=breakcore;jungle;drum;break;sampler;generator;
+StartupWMClass=shatterbox

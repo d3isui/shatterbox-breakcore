@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shatterbox"
+version = "0.2.0"
+description = "Breakcore generator for Linux: loops and songs from onboard or your own samples"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-only"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "soundfile>=0.12"]
+
+[project.optional-dependencies]
+gui = ["PySide6-Essentials>=6.5"]
+dev = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/d3isui/shatterbox-breakcore"
+Issues = "https://github.com/d3isui/shatterbox-breakcore/issues"
+
+[project.scripts]
+shatterbox = "shatterbox.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["shatterbox*"]
+
+[tool.setuptools.package-data]
+shatterbox = ["data/*", "kit/*.json", "kit/*.md", "kit/LICENSE", "kit/*/*.flac"]
